@@ -1,0 +1,57 @@
+Start testing: Dec 10 23:12 CST
+----------------------------------------------------------
+1/2 Testing: RingMathTest.NextIndexWrapsAround
+1/2 Test: RingMathTest.NextIndexWrapsAround
+Command: "/home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/ring_math_test" "--gtest_filter=RingMathTest.NextIndexWrapsAround" "--gtest_also_run_disabled_tests"
+Directory: /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build
+"RingMathTest.NextIndexWrapsAround" start time: Dec 10 23:12 CST
+Output:
+----------------------------------------------------------
+Running main() from /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = RingMathTest.NextIndexWrapsAround
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RingMathTest
+[ RUN      ] RingMathTest.NextIndexWrapsAround
+[       OK ] RingMathTest.NextIndexWrapsAround (0 ms)
+[----------] 1 test from RingMathTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RingMathTest.NextIndexWrapsAround" end time: Dec 10 23:12 CST
+"RingMathTest.NextIndexWrapsAround" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/2 Testing: RingMathTest.RingUsedCalculatesCorrectly
+2/2 Test: RingMathTest.RingUsedCalculatesCorrectly
+Command: "/home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/ring_math_test" "--gtest_filter=RingMathTest.RingUsedCalculatesCorrectly" "--gtest_also_run_disabled_tests"
+Directory: /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build
+"RingMathTest.RingUsedCalculatesCorrectly" start time: Dec 10 23:12 CST
+Output:
+----------------------------------------------------------
+Running main() from /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = RingMathTest.RingUsedCalculatesCorrectly
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RingMathTest
+[ RUN      ] RingMathTest.RingUsedCalculatesCorrectly
+[       OK ] RingMathTest.RingUsedCalculatesCorrectly (0 ms)
+[----------] 1 test from RingMathTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"RingMathTest.RingUsedCalculatesCorrectly" end time: Dec 10 23:12 CST
+"RingMathTest.RingUsedCalculatesCorrectly" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 10 23:12 CST

@@ -1,0 +1,5 @@
+if(EXISTS "/home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/ring_math_test[1]_tests.cmake")
+  include("/home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/ring_math_test[1]_tests.cmake")
+else()
+  add_test(ring_math_test_NOT_BUILT ring_math_test_NOT_BUILT)
+endif()

@@ -1,0 +1,3 @@
+RingMathTest.NextIndexWrapsAround 3 0.00216949
+RingMathTest.RingUsedCalculatesCorrectly 3 0.00195581
+---

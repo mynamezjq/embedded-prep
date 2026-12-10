@@ -1,0 +1,2 @@
+/usr/bin/ar qc libring_math.a CMakeFiles/ring_math.dir/src/ring_math.cpp.o
+/usr/bin/ranlib libring_math.a

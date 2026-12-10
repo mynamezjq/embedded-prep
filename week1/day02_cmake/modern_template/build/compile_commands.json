@@ -1,0 +1,38 @@
+[
+{
+  "directory": "/home/pcell/embedded-prep/week1/day02_cmake/modern_template/build",
+  "command": "/usr/bin/c++  -I/home/pcell/embedded-prep/week1/day02_cmake/modern_template/include -std=c++17 -Wall -Wextra -Wpedantic -fsanitize=address,undefined -fno-omit-frame-pointer -g -o CMakeFiles/ring_math.dir/src/ring_math.cpp.o -c /home/pcell/embedded-prep/week1/day02_cmake/modern_template/src/ring_math.cpp",
+  "file": "/home/pcell/embedded-prep/week1/day02_cmake/modern_template/src/ring_math.cpp",
+  "output": "CMakeFiles/ring_math.dir/src/ring_math.cpp.o"
+},
+{
+  "directory": "/home/pcell/embedded-prep/week1/day02_cmake/modern_template/build",
+  "command": "/usr/bin/c++  -I/home/pcell/embedded-prep/week1/day02_cmake/modern_template/include -isystem /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googletest/include -isystem /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googletest -std=c++17 -fsanitize=address,undefined -fno-omit-frame-pointer -g -o CMakeFiles/ring_math_test.dir/tests/ring_math_test.cpp.o -c /home/pcell/embedded-prep/week1/day02_cmake/modern_template/tests/ring_math_test.cpp",
+  "file": "/home/pcell/embedded-prep/week1/day02_cmake/modern_template/tests/ring_math_test.cpp",
+  "output": "CMakeFiles/ring_math_test.dir/tests/ring_math_test.cpp.o"
+},
+{
+  "directory": "/home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-build/googlemock",
+  "command": "/usr/bin/c++  -I/home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googlemock/include -I/home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googlemock -isystem /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googletest/include -isystem /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googletest -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock.dir/src/gmock-all.cc.o -c /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "file": "/home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o"
+},
+{
+  "directory": "/home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-build/googlemock",
+  "command": "/usr/bin/c++  -isystem /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googlemock/include -isystem /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googlemock -isystem /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googletest/include -isystem /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googletest -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "file": "/home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o"
+},
+{
+  "directory": "/home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-build/googletest",
+  "command": "/usr/bin/c++  -I/home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googletest/include -I/home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googletest -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest.dir/src/gtest-all.cc.o -c /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "file": "/home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o"
+},
+{
+  "directory": "/home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-build/googletest",
+  "command": "/usr/bin/c++  -isystem /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googletest/include -isystem /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googletest -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "file": "/home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o"
+}
+]

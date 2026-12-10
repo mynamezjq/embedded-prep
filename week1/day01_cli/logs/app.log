@@ -1,0 +1,5 @@
+[INFO] 10:00:01 init shm ringbuffer size=4096
+[WARN] 10:00:02 latency spike=120us
+[FATAL] 10:00:03 mmap failed errno=12
+[INFO] 10:00:04 retry ok
+[FATAL] 10:00:05 dma timeout channel=2

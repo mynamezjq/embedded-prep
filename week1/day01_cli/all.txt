@@ -1,0 +1,8 @@
+ls: 无法访问 '/not_exist': 没有那个文件或目录
+.:
+all.txt
+err.txt
+include
+latest.log
+logs
+src

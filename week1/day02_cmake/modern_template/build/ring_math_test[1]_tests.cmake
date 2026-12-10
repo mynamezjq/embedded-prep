@@ -1,0 +1,5 @@
+add_test([=[RingMathTest.NextIndexWrapsAround]=]  /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/ring_math_test [==[--gtest_filter=RingMathTest.NextIndexWrapsAround]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[RingMathTest.NextIndexWrapsAround]=]  PROPERTIES WORKING_DIRECTORY /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[RingMathTest.RingUsedCalculatesCorrectly]=]  /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build/ring_math_test [==[--gtest_filter=RingMathTest.RingUsedCalculatesCorrectly]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[RingMathTest.RingUsedCalculatesCorrectly]=]  PROPERTIES WORKING_DIRECTORY /home/pcell/embedded-prep/week1/day02_cmake/modern_template/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  ring_math_test_TESTS RingMathTest.NextIndexWrapsAround RingMathTest.RingUsedCalculatesCorrectly)

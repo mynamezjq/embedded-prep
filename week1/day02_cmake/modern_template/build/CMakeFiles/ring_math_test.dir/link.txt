@@ -1,0 +1,1 @@
+/usr/bin/c++ -fsanitize=address,undefined CMakeFiles/ring_math_test.dir/tests/ring_math_test.cpp.o -o ring_math_test  libring_math.a lib/libgtest_main.a lib/libgtest.a 
